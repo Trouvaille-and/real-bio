@@ -1,0 +1,19 @@
+{
+  "block": "minecraft:potatoes",
+  "stages": 8,
+  "gdd_required": 1350,
+  "temp_min_k": 279.15,
+  "temp_max_k": 303.15,
+  "water_need": 0.54,
+  "fertility_need": 0.51,
+  "season": [
+    "SPRING",
+    "SUMMER"
+  ],
+  "seed": "minecraft:potato",
+  "yield": {
+    "item": "minecraft:potato",
+    "min": 2,
+    "max": 5
+  }
+}

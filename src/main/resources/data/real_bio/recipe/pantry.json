@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "real_bio:pantry",
+    "count": 1
+  },
+  "pattern": [
+    " W ",
+    "WBW",
+    " W "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:barrel"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "real_bio:block/feed_trough"
+    },
+    "level=1": {
+      "model": "real_bio:block/feed_trough_1"
+    },
+    "level=2": {
+      "model": "real_bio:block/feed_trough_2"
+    },
+    "level=3": {
+      "model": "real_bio:block/feed_trough_3"
+    },
+    "level=4": {
+      "model": "real_bio:block/feed_trough_4"
+    },
+    "level=5": {
+      "model": "real_bio:block/feed_trough_5"
+    },
+    "level=6": {
+      "model": "real_bio:block/feed_trough_6"
+    },
+    "level=7": {
+      "model": "real_bio:block/feed_trough_7"
+    }
+  }
+}

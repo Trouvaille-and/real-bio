@@ -1,0 +1,19 @@
+{
+  "block": "minecraft:beetroots",
+  "stages": 4,
+  "gdd_required": 850,
+  "temp_min_k": 277.15,
+  "temp_max_k": 301.15,
+  "water_need": 0.43,
+  "fertility_need": 0.41,
+  "season": [
+    "SPRING",
+    "AUTUMN"
+  ],
+  "seed": "minecraft:beetroot_seeds",
+  "yield": {
+    "item": "minecraft:beetroot",
+    "min": 1,
+    "max": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{"type":"minecraft:item","name":"real_bio:turnip_seeds"}],
+      "conditions": [{"condition":"minecraft:survives_explosion"}]
+    },
+    {
+      "rolls": 1,
+      "entries": [{"type":"minecraft:item","name":"real_bio:turnip"}],
+      "conditions": [
+        {"condition":"minecraft:survives_explosion"},
+        {"condition":"minecraft:block_state_property","block":"real_bio:turnips","properties":{"age":"7"}}
+      ]
+    }
+  ]
+}

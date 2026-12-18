@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="real_bio"
+version="0.1.0"
+displayName="REAL · 生态与生物"
+description="作物、饲养、分解与土壤"
+[[dependencies.real_bio]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.real_bio]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+
+[[mixins]]
+config="real_bio.mixins.json"
+[[mixins]]
+config="real_bio.animals.mixins.json"

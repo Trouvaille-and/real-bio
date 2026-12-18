@@ -1,0 +1,8 @@
+{
+  "entity_type": "minecraft:chicken",
+  "fed_ticks": 24000,
+  "hydrated_ticks": 36000,
+  "breeding_age_limit_days": 120,
+  "minimum_breeding_kelvin": 268,
+  "maximum_breeding_kelvin": 315
+}

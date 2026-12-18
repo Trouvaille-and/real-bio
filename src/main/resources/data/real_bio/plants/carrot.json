@@ -1,0 +1,19 @@
+{
+  "block": "minecraft:carrots",
+  "stages": 8,
+  "gdd_required": 1150,
+  "temp_min_k": 277.15,
+  "temp_max_k": 302.15,
+  "water_need": 0.47,
+  "fertility_need": 0.48,
+  "season": [
+    "SPRING",
+    "AUTUMN"
+  ],
+  "seed": "minecraft:carrot",
+  "yield": {
+    "item": "minecraft:carrot",
+    "min": 2,
+    "max": 4
+  }
+}

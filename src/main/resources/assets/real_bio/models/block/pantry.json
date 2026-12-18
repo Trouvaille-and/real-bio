@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "real_bio:block/pantry_side",
+    "north": "real_bio:block/pantry_front",
+    "south": "real_bio:block/pantry_front",
+    "east": "real_bio:block/pantry_side",
+    "west": "real_bio:block/pantry_side",
+    "up": "real_bio:block/pantry_top",
+    "down": "real_bio:block/container_base"
+  }
+}

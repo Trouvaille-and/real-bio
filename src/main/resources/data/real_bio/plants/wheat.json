@@ -1,0 +1,19 @@
+{
+  "block": "minecraft:wheat",
+  "stages": 8,
+  "gdd_required": 1200,
+  "temp_min_k": 278.15,
+  "temp_max_k": 303.15,
+  "water_need": 0.4,
+  "fertility_need": 0.43,
+  "season": [
+    "SPRING",
+    "SUMMER"
+  ],
+  "seed": "minecraft:wheat_seeds",
+  "yield": {
+    "item": "minecraft:wheat",
+    "min": 1,
+    "max": 3
+  }
+}

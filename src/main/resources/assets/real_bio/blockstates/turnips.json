@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "real_bio:block/turnips_stage0"
+    },
+    "age=1": {
+      "model": "real_bio:block/turnips_stage1"
+    },
+    "age=2": {
+      "model": "real_bio:block/turnips_stage2"
+    },
+    "age=3": {
+      "model": "real_bio:block/turnips_stage3"
+    },
+    "age=4": {
+      "model": "real_bio:block/turnips_stage4"
+    },
+    "age=5": {
+      "model": "real_bio:block/turnips_stage5"
+    },
+    "age=6": {
+      "model": "real_bio:block/turnips_stage6"
+    },
+    "age=7": {
+      "model": "real_bio:block/turnips_stage7"
+    }
+  }
+}

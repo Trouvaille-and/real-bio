@@ -1,0 +1,8 @@
+{
+  "entity_type": "minecraft:sheep",
+  "fed_ticks": 36000,
+  "hydrated_ticks": 48000,
+  "breeding_age_limit_days": 240,
+  "minimum_breeding_kelvin": 254,
+  "maximum_breeding_kelvin": 315
+}

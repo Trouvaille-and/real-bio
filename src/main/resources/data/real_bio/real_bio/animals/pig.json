@@ -1,0 +1,8 @@
+{
+  "entity_type": "minecraft:pig",
+  "fed_ticks": 30000,
+  "hydrated_ticks": 42000,
+  "breeding_age_limit_days": 180,
+  "minimum_breeding_kelvin": 260,
+  "maximum_breeding_kelvin": 315
+}
