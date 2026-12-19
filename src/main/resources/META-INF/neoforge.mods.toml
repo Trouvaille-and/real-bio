@@ -5,6 +5,7 @@ license="All Rights Reserved"
 modId="real_bio"
 version="0.1.0"
 displayName="REAL · 生态与生物"
+logoFile="real-icon.png"
 description="作物、饲养、分解与土壤"
 [[dependencies.real_bio]]
 modId="neoforge"

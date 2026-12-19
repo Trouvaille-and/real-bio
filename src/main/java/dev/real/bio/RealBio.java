@@ -54,6 +54,8 @@ public final class RealBio {
         ENTITIES.register(bus);
         BioCrops.register(bus);
         BioAnimals.register(bus);
+        BioFruit.register(bus);
+        BioPredation.register();
         bus.addListener((BuildCreativeModeTabContentsEvent event) -> {
             if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) ITEMS.getEntries().forEach(item -> event.accept(item.get()));
         });

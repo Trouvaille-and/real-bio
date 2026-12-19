@@ -27,5 +27,8 @@
   "message.real_bio.trough_level": "饲料 %1$s/%2$s",
   "message.real_bio.animal_thirsty": "这只动物口渴了，需要饮水。",
   "message.real_bio.animal_fed": "这只动物已经进食。",
-  "real_bio.fermentation_water": "随身携带一瓶水即可开始发酵。"
+  "real_bio.fermentation_water": "随身携带一瓶水即可开始发酵。",
+  "real_bio.fruit_picked": "已摘下一枚苹果。",
+  "real_bio.fruit_season": "苹果在夏季和秋季成熟。",
+  "real_bio.fruit_unripe": "这棵树暂时没有成熟果实。"
 }

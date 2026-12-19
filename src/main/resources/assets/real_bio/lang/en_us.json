@@ -27,5 +27,8 @@
   "message.real_bio.trough_level": "Feed %1$s/%2$s",
   "message.real_bio.animal_thirsty": "This animal is thirsty. It needs water.",
   "message.real_bio.animal_fed": "This animal has eaten.",
-  "real_bio.fermentation_water": "Carry a water bottle to start fermentation."
+  "real_bio.fermentation_water": "Carry a water bottle to start fermentation.",
+  "real_bio.fruit_picked": "Picked an apple.",
+  "real_bio.fruit_season": "Apples ripen in summer and autumn.",
+  "real_bio.fruit_unripe": "This tree has no ripe fruit yet."
 }
